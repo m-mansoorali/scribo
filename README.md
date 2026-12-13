@@ -117,4 +117,4 @@ Or with GitHub CLI: `gh repo create grammar-gemini --public --source=. --remote=
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Apache. See [LICENSE](LICENSE).
