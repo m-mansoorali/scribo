@@ -2,6 +2,12 @@
 
 A lightweight, keyboard-driven grammar correction, polishing, and translation tool built with [Hammerspoon](https://www.hammerspoon.org/) and the Gemini API. Select text in a macOS application, press **Ctrl+Shift+G**, choose an action, review the AI output, and confirm replacement.
 
+<h2 align="center">🎬 Scribo in Action</h2>
+
+<p align="center">
+  <img src="assets/scribo-demo.gif" alt="Scribo Demo" width="700">
+</p>
+
 ## Features
 
 - **Grammar:** Correct spelling, grammar, and punctuation.
