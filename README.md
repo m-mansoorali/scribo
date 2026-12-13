@@ -24,11 +24,9 @@ A lightweight, keyboard-driven grammar correction, polishing, and translation to
 
 ```bash
 # After cloning this repository:
-cd grammar-gemini
+cd scribo
 bash install.sh
 ```
-
-The installer **backs up existing** `~/.hammerspoon/init.lua` and `~/scripts/fix-grammar.sh` before installing. If you have other Hammerspoon customizations, **merge** `hammerspoon/init.lua` instead of replacing your config.
 
 Set your API key locally (never commit it):
 
@@ -98,22 +96,6 @@ The Bash script sends text as JSON with `jq`, and prints only model output to st
 - **429:** Wait for quota reset or review rate limits in Google AI Studio.
 - **Hammerspoon error:** Open Hammerspoon Console and check the printed stderr.
 - **Nothing pasted:** Check macOS Accessibility permission for Hammerspoon and ensure the original selection still exists.
-
-## Publish to GitHub
-
-```bash
-git init
-git add .
-git commit -m "Initial release: Gemini writing assistant"
-git branch -M main
-# Create an empty repository on GitHub named grammar-gemini, then:
-git remote add origin https://github.com/YOUR_USERNAME/grammar-gemini.git
-git push -u origin main
-```
-
-Or with GitHub CLI: `gh repo create grammar-gemini --public --source=. --remote=origin --push` after committing.
-
-**Security check before publishing:** `git diff --cached` and `git status` to verify that no API keys, personal files, or logs are included.
 
 ## License
 
